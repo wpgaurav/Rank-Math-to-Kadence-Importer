@@ -1,0 +1,36 @@
+# WordPress
+.htaccess
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Composer
+vendor/
+composer.lock
+
+# NPM
+node_modules/
+package-lock.json
+
+# Build files
+*.map
+*.min.js
+*.min.css
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+*.bak
